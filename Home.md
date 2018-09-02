@@ -4,7 +4,7 @@
 
 ## Table of Contents
 
-1. [Step-by-Step Walkthrough of determineParticleSizes.py](https://bitbucket.org/instrumentworks/fsi-python/wiki/1.%20Step-by-Step%20Walkthrough%20of%20determineParticleSizes.py)
-2. [Descriptions of Constants](https://bitbucket.org/instrumentworks/fsi-python/wiki/2.%20Descriptions%20of%20Constants)
-3. [Descriptions of Measurements](https://bitbucket.org/instrumentworks/fsi-python/wiki/3.%20Descriptions%20of%20Measurements)
-4. [Testing Sets Image Descriptions](https://bitbucket.org/instrumentworks/fsi-python/wiki/4.%20Testing%20Sets%20Image%20Descriptions)
+1. [Step-by-Step Walkthrough of determineParticleSizes.py](https://github.com/mysticalflyte/fsi_python_image_analysis/wiki/1.-Step-by-Step-Walkthrough-of-determineParticleSizes.py)
+2. [Descriptions of Constants](https://github.com/mysticalflyte/fsi_python_image_analysis/wiki/2.-Descriptions-of-Constants.md)
+3. [Descriptions of Measurements](https://github.com/mysticalflyte/fsi_python_image_analysis/wiki/3.-Descriptions-of-Measurements)
+4. [Testing Sets Image Descriptions](https://github.com/mysticalflyte/fsi_python_image_analysis/wiki/4.-Testing-Sets-Image-Descriptions)
